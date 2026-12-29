@@ -12,6 +12,7 @@ The task is to build a machine learning model to predict CO2 emissions by differ
 * Class of vehicle
 * Fuel consumption (on highways, in city roads)
 
+
 Project also aims at testing the influence of different independent features on the emission of CO2 using statistical methods. 
 
 <img src = "https://github.com/d0r1h/CO2-Emission-by-Cars/blob/main/static/co2_emission.gif" width = 200>
