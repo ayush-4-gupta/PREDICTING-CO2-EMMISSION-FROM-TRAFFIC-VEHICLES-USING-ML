@@ -3,7 +3,6 @@ A reliable End to End Machine Learning Model to predict CO2 Emissions in differe
 
 ### Description
 
-
 The task is to build a machine learning model to predict CO2 emissions by different types of cars based on features such as:
 
 * Model of car
