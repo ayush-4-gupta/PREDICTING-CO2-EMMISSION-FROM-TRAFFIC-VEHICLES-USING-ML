@@ -6,7 +6,8 @@ import pandas as pd
 from sklearn.linear_model import LinearRegression
 from flask import Flask, render_template, request
 from sklearn.model_selection import train_test_split
-
+import warnings 
+warnings.filterwarning("ignore")
 
 
 
